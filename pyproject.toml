@@ -1,0 +1,12 @@
+[project]
+name = "build-reasoning"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "reasoning-from-scratch>=0.1.2",
+    "sympy>=1.14.0",
+    "tokenizers>=0.21.2",
+    "torch>=2.7.1",
+]
